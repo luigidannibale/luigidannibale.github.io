@@ -1,415 +1,88 @@
-<!--
-  Website on Luigi D'annibale, developed by Luigi D'annibale, to advertise Luigi D'annibale.
-  Version 1.0, first developed in March/2021
-  Version 1.1, fixed problems on mobile layout, April/2/2022
-  Version 2.0, October 2024 Update - Website template revamped and personal information refreshed after not posting for two years.
--->
-<htnml>
-    <head>
-       
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        
-        <title>Luigi D'annibale</title>
-        <meta name="generator" content="Jekyll v3.9.0">
-        <meta property="og:title" content="Luigi D'annibale">
-        <meta property="og:locale" content="en_US">
-        <link rel="canonical" href="https://luigidannibale.github.io/">
-        <link rel="icon" href="./img/wifi-connection.png" type="image/png">
-        <a style="visibility: hidden;" href="https://www.flaticon.com/free-stickers/hamster" title="hamster stickers">Hamster stickers created by Stickers - Flaticon</a>
-        <meta property="og:url" content="https://luigidannibale.github.io/">
-        <meta property="og:site_name" content="Luigi D'annibale">
-        <script type="application/ld+json">
-            {
-            "headline":"Luigi D'annibale",
-            "url":"https://luigidannibale.github.io/",
-            "@type":"WebSite",
-            "name":Luigi D'annibale",
-            }
-        </script>
-        <link rel="stylesheet" href="./index.css">
-        <script src="https://kit.fontawesome.com/46a4371c55.js" crossorigin="anonymous"></script>                
-    </head>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luigi D'annibale</title>
+<meta name="description" content="Luigi D'annibale, full stack junior developer: competenze, istruzione, percorso e curriculum.">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"><div id="canvas"></div></div>
 
-    <body id = "Home">
-        <div class="wrapper">
-          <header>
-            <h1><a href="https://luigidannibale.github.io/">Luigi D'annibale</a></h1>
-            <blockquote>
-              <p style="text-align:left">Punta in alto e vai oltre</p>
-            </blockquote>
-             <ul class="downloads">
-              <li><a href="" onclick="showSection('welcome')"><br>Home</a></li>
-              <li><a href="#contacts" onclick="showSection('contacts')"><br>Contatti</a></li>
-              <li><a href="https://docs.google.com/document/d/1EaPq0nKpSG8BRaoHYY94DApZMsTBhDUpLWu2N3aHFWk/edit?usp=sharing"><br>Curriculum</a></li>
-            </ul>            
-            <ul class="downloads">
-              <li><a href="#skills" onclick="showSection('skills')"><br>Competenze</a></li>
-              <li><a href="#education" onclick="showSection('education')"><br>Istruzione</a></li>
-              <li><a href="#projects" onclick="showSection('projects')"><br>Progetti</a></li>     
-            </ul>                        
-            <br><br>
-            <ul class="downloads" style="width: 90; margin: 50 0 5">
-              <li style="display: contents;"><a href="eng-index.html" id="translate" ><br>English</a></li>                           
-            </ul>            
-          </header>
+<div class="layout">
+  <aside>
+    <h1><a href="#home">Luigi D'annibale</a></h1>
+    <blockquote data-t="motto"></blockquote>
+    <nav>
+      <div class="bar"><a href="#home" data-t="n_home"></a><a href="#contatti" data-t="n_ct"></a><a href="#curriculum" data-t="n_cv"></a></div>
+      <div class="bar"><a href="#competenze" data-t="n_sk"></a><a href="#istruzione" data-t="n_ed"></a><a href="#percorso" data-t="n_pe"></a></div>
+    </nav>
+    <div class="extra"><button id="lang" type="button" data-t="langBtn"></button></div>
+    <div class="tag">Keep it simple ... <button id="stylish" type="button" aria-pressed="false" data-t="stylish"></button></div>
+  </aside>
 
-          <section id = "welcome">
-            <p>
-                <img style="float: left; margin-right: 10px; margin-top: 10px;" src="">
-                <br>
-                <span style="font-size: 15px;">
-                  Welcome · Benvenuto · أهلا بك · ようこそ · Bienvenida · 欢迎 · ترحيب · Bienvenue · Chào mừng · 歓迎 · добро пожаловать · Willkommen · स्वागत · 환영 · 
-                  Boas-vindas · kuwakaribisha to my web-page!
-                  <br>                  
-                </span>
-                <br>
-                            
-                <table id="table-about-me">
-                    <tr>
-                        <td id="details">
-                            <h2 style="color:darkred;">Dettagli</h2>
-                            <ul style="list-style: none; padding: 0; margin-bottom: 20px;">
-                              <li><strong>Nome:</strong></li>
-                              <li style="margin: 1px 0 6px;">Luigi D'annibale</li>                    
-                              <li><strong>Età:</strong></li>
-                              <li id="age" style="margin: 1px 0 6px;"></li>
-                              <li><strong>Posizione:</strong></li>
-                              <li style="margin: 1px 0 6px;">Aprilia (LT), Italy</li>
-                            </ul>                            
-                            <!--<a href="luigidannibale.github.io">More about me</a><br>-->
-                        </td>
-                        <td id="about-me">
-                            <h2 style="color:darkred;">Su di me</h2>                            
-                            <span >
-                              Trovo soluzioni, mi innamoro dei problemi a cui lavoro, mi impegno a guardarli sempre da prospettive diverse,
-                              vedo la programmazione come il mio strumento principale, ma non vorrei limitarmi ad essere un programmatore:
-                              mi affascina piuttosto tutto il processo ingegneristico che si cela dietro il software. <br>
-                              Cerco sempre di essere molto attento alla cura delle piccole cose, d'altronde il diavolo sta nei dettagli.<br>                          
-                              Adoro lavorare in gruppo, organizzare il mio lavoro integrandolo in un'ambiente di collaborazione, coordinare i miei compagni,
-                              cercare insime nuove soluzioni e modi di implementarle, credo sia l'unico modo per affrontare problemi molto complessi; 
-                              da soli si può fare tanto, ma collaborando si può fare molto di più, nonostante alcune volte richieda più impegno. <br>                              
-                            </span>
-                        </td>
-                    </tr>
-                </table>
-            <p>
-          </section>
-
-          <section id="education" class="hidden">
-            <table style="width: 650px;">
-              <h1 style="color:maroon">Istruzione: </h1>
-              <blockquote>
-                "Vivi come se dovessi morire domani. <br>
-                Impara come se dovessi vivere per sempre.”<br> 
-                ― Mahatma Gandhi
-              </blockquote>
-              <tr>
-                <td class="col1"> 
-                  <strong>Università La Sapienza</strong> <br>
-                  <span class="date">Settembre 2021 - Marzo 2025</span>
-                </td>
-                <td class="col2">
-                  <strong>Laurea Triennale - <a href="https://corsidilaurea.uniroma1.it/it/corso/2021/29923/home">L-31 Informatica</a> - 110/110 e lode </strong>
-                  <br>
-                  <span>
-                    <br>
-                      Sono stato molto entusiasta del percorso che ho intrapreso e ho trovato il corso estremamente costruttivo e coinvolgente. <br>  
-                      Inizialmente ho acquisito competenze solide sui linguaggi di programmazione, comprendendo a fondo la complessità e l'efficienza degli algoritmi e studiando come ottimizzarli per ottenere le migliori prestazioni. <br>  
-                      Successivamente, ho approfondito le basi dei componenti hardware e software dei computer, scoprendo i fondamenti dell'architettura informatica. <br>  
-                      Con il passare del tempo, ho esteso le mie conoscenze ad argomenti più avanzati, tra cui le basi di dati, la logica algebrica e i sistemi, comprendendo il ciclo di vita dei dati e le strutture su cui si fondano i sistemi complessi. <br>  
-                      Questo percorso si è concluso con il conseguimento della laurea il 28 marzo 2025, dopo aver completato la mia tesi. <br>  
-                      Ora sono pronto ad affrontare nuove sfide in questo ambito e a continuare a crescere come ingegnere del software, puntando a contribuire a progetti di grande impatto. <br>
-                  </span>
-                  <br>
-                  <img src="./img/location-pin.png" alt="" style="height: 12px; width: 12px; margin-top: 5px;"><span class="location"> Roma, Italia </span>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="col1">
-                  <strong>Carlo e Nello Rosselli</strong> <br>
-                  <spam class="date">Settembre 2016 - Giugno 2021</spam> 
-                </td>
-                <td class="col2"> 
-                  <strong>Superiori - IT (Articolazione Informatica) - 100/100</strong>
-                  <br>
-                  <span>
-                    <br>
-                    Mi sono diplomato alle scuole superiori con il massimo dei voti, ottenendo 100/100. <br>
-                    Durante il mio percorso di studi, ho sviluppato un forte interesse per la programmazione, accompagnato da una passione per lo studio dei sistemi e delle reti, la matematica e la storia. <br>
-                    Queste materie non solo mi hanno permesso di costruire una solida base di competenze, ma mi hanno anche insegnato a pensare in modo critico e analitico. <br>
-                    Già dal terzo anno, ho scoperto che la programmazione era la mia vera passione: mi affascinava l’idea di risolvere problemi complessi sviluppando algoritmi efficaci e soluzioni innovative. <br>
-                    Questo approccio mi ha fatto vedere la programmazione come un vero e proprio gioco intellettuale, in cui il divertimento e la sfida risiedono nel trovare la strada più elegante e ottimizzata per risolvere qualsiasi problema. <br>
-                    Da allora, questa passione non ha fatto altro che crescere, spingendomi ad approfondire sempre di più le mie conoscenze e a cercare costantemente nuove sfide. <br>
-                  </span> 
-                  <br>
-                  <img src="./img/location-pin.png" alt="" style="height: 12px; width: 12px; margin-top: 5px;"><span class="location"> Aprilia, Italia</span> 
-                </td>
-              </tr>
-            </table>
-          </section>
-          
-          <section id="skills" class="hidden">
-            <h1 style="color:maroon">Competenze</h1>
-            <blockquote>
-              <p>“I due giorni più importanti della tua vita sono: il giorno in cui nasci, ed il giorno in cui capisci il perché.” <br> - Mark Twain</p>
-            </blockquote>
-            <h3 style="color:darkred;">Linguaggi di programmazione</h3>
-            <ul>                
-                <li style="height: 21px;">
-                  <span>Python </span>
-                  <img class="star4" src="./img/4 stars.png" alt="">
-                </li>
-                <li style="height: 21px;">
-                  <span> Java </span>
-                 <img class="star4" src="./img/4 stars.png" alt="">
-                </li>
-                <li style="height: 21px;">
-                  <span>C++</span>
-                  <img class="star4" src="./img/4 stars.png" alt=""> 
-                </li>
-                <li>
-                  <span>C#</span>
-                  <img class="star3" src="./img/3 stars.png" alt="">
-                </li>                  
-                <li>
-                  <span>HTML</span>
-                  <img class="star3" src="./img/3 stars.png" alt="">
-                </li>
-                <li>
-                  <span>SQL</span>
-                  <img class="star3" src="./img/3 stars.png" alt="" >
-                </li>
-                <li>
-                  <span>CSS</span>
-                  <img class="star2" src="./img/2 stars.png" alt="">
-                </li>
-                <li>
-                  <span>Javascript</span>
-                  <img class="star2" src="./img/2 stars.png" alt="" >
-                </li>
-                <li>
-                  <span>PHP</span>
-                  <img class="star" src="./img/1 stars.png" alt="" >
-                </li>                
-            </ul>
-            <br>
-            <h3 style="color:darkred;">Lingue</h3>
-            <ul>              
-              <li>
-                <span>Italiano (Madrelingua)</span>
-                <img class="star5" src="./img/5 stars.png" alt="">
-              </li>
-              <li>
-                  <span>Inglese (B2)</span>
-                  <img class="star4" src="./img/4 stars.png" alt="">                    
-              </li>
-            </ul>
-            <br>
-            <h3 style="color:darkred;">Strumenti</h3>
-            <ul>                
-                <li>
-                  <span>Visual Studio Code</span> 
-                  <img class="star4" src="./img/4 stars.png" alt="">
-                </li>
-                <li>
-                  <span>GitHub</span>
-                  <img class="star4" src="./img/4 stars.png" alt="">
-                </li>
-                <li>
-                  <span>ChatGPT</span>
-                  <img class="star4" src="./img/4 stars.png" alt="">
-                </li>
-                <li>
-                  <span>MS Office</span>
-                  <img class="star3" src="./img/3 stars.png" alt="">
-                </li>                  
-                <li>
-                  <span>Adobe Photoshop</span>
-                  <img class="star2" src="./img/2 stars.png" alt="">
-                </li>
-            </ul>
-            <br>
-            <h3 style="color:darkred;">Sistemi operativi</h3>
-            <ul>              
-              <li>
-                <span>Windows</span>
-                <img class="star4" src="./img/4 stars.png" alt="">
-              </li>
-              <li>
-                <span>Linux (Endevouros) </span>
-                <img class="star3" src="./img/3 stars.png" alt="">                    
-              </li>
-              <li>
-                <span>Linux (Ubuntu) </span>
-                <img class="star3" src="./img/3 stars.png" alt="">                    
-              </li>
-            </ul>
-          </section>
-
-          <section id = "contacts" class="hidden">
-            <h2 id="contact--">Se vuoi contattarmi:  <a name="contact"></a></h2>
-            <blockquote>
-              <p>Se mi scrivi una e-mail, oppure mi mandi un messaggio su whatsapp, risponderò il prima possibile.</p>
-            </blockquote>
-            <p>
-                <br><br>
-                &nbsp;E-mail personale : <a href="mailto:luigi.dannibale02@gmail.com">luigi.dannibale02@gmail.com</a><br>
-                &nbsp;E-mail studentesca Sapienza: <a href="mailto:dannibale.1991254@studenti.uniroma1.it">dannibale.1991254@studenti.uniroma1.it</a> <br>
-                &nbsp;Whatsapp : <a href="https://wa.me/393317626937">+39 331-7626937</a><br>                
-            </p>
-          </section>
-          
-          <section id = "projects" class="hidden">
-            <h1 style="color:maroon">Progetti</h1>
-            <blockquote>
-              “I miei gusti sono semplici: <br>
-              mi soddisfo facilmente con il meglio.” <br>                  
-              ― Winston S. Churchill
-            </blockquote>            
-            <br><br><br>            
-            <h3 class="proj-h3 wide-element"><a href="docs/Hand_chess_tesi.pdf">Lavoro di tirocinio: Hand-chess</a><img class="star5" src="./img/5 stars.png" alt=""></h3> 
-                <span> Piattaforma per gioacare a scacchi tramite un modulo di riconoscimento per gestures manuali realizzato in python.</span>
-                <table class="wide-element">              
-                  <tr>
-                    <td class="col1">                  
-                      <img src="./img/Hand-chess/1.png" alt="">
-                    </td>
-                    <td class="col2">                  
-                      <img src="./img/Hand-chess/2.png" alt="">
-                    </td>
-                  </tr>
-                  <tr>
-                    <td class="col1">                  
-                      <img src="./img/Hand-chess/3.png" alt="">
-                    </td>
-                    <td class="col2">                  
-                      <img src="./img/Hand-chess/4.png" alt="">
-                    </td>
-                  <tr>
-                    <td class="col1">                  
-                      <img src="./img/Hand-chess/5.png" alt="">
-                    </td>
-                    <td class="col2">                  
-                      <img src="./img/Hand-chess/61.png" alt="">
-                    </td>
-                  </tr>                  
-                </table>
-      
-            <hr class="separator wide-element">
-
-            <h3 class="proj-h3 wide-element"><a href="https://github.com/luigidannibale/JUno-project">JUNO</a><img class="star5" src="./img/5 stars.png" alt=""></h3> 
-            <span> Piattaforma MVC per gioacare ad Uno realizzata tramite java.</span>
-            <table class="wide-element">              
-              <tr>
-                <td class="col1">                  
-                  <img src="./img/Juno/1.png" alt="">
-                </td>
-                <td class="col2">                  
-                  <img src="./img/Juno/2.png" alt="">
-                </td>
-              </tr>
-              <tr>
-                <td class="col1">                  
-                  <img src="./img/Juno/3.png" alt="">
-                </td>
-                <td class="col2">                  
-                  <img src="./img/Juno/4.png" alt="">
-                </td>
-              </tr>
-              <tr>
-                <td class="col1">                  
-                  <img src="./img/Juno/6.png" alt="">
-                </td>
-                <td class="col2">                  
-                  <img src="./img/Juno/5.png" alt="">
-                </td>
-              </tr>
-            </table>
-      
-            <hr class="separator wide-element">
-
-            <h3 class="proj-h3 wide-element"><a href="https://github.com/luigidannibale/Ingegneria-del-software">Ingegneria degli scacchi</a><img class="star4" src="./img/4 stars.png" alt=""></h3>
-            <span> Piattaforma basata su MVC per giocare a scacchi. <br> Come modello è stata usata una <a href="https://github.com/Disservin/chess-library">libreria esterna</a> per gestire il gioco, invece per quanto riguarda il gioco contro il computer è stato integrato stockfish. </span>
-            <table class="wide-element">                          
-              <tr>
-                <td class="col1">
-                  <img src="./img/Ingegneria/play.png" alt="">  
-                </td>
-                <td class="col2">
-                  <img src="./img/Ingegneria/watch.png" alt="">  
-                </td>
-              </tr>       
-              <tr>
-                <td class="col1">
-                  <img src="./img/Ingegneria/loading.png" alt="">  
-                </td>
-                <td class="col2">
-                  <img src="./img/Ingegneria/ambiente_software.png" alt="">  
-                </td>
-              </tr>       
-                     
-            </table>
-            
-            <hr class="separator wide-element">
-
-            <h3 class="proj-h3  wide-element"><a href="https://github.com/luigidannibale/Istituto-Verdi-Website">Istituto Verdi</a><img class="star3" src="./img/3 stars.png" alt=""></h3>
-            <span> Sito web di un ospedale, sviluppato da me come tesi di maturità.</span>   
-            <table class="wide-element">                            
-              <tr>
-                <td class="col1">
-                  <a href="https://luigidannibale.altervista.org/">
-                    <img src="./img/Istituto Verdi/home.png" alt="">
-                  </a>  
-                </td>
-                <td class="col2">
-                  <a href="https://luigidannibale.altervista.org#contatti">
-                    <img src="./img/Istituto Verdi/contatti.png" alt="">  
-                  </a>
-                </td>
-              </tr>
-              <tr>
-                <td class="col1">
-                  <a href="https://luigidannibale.altervista.org#prestazioni">
-                    <img src="./img/Istituto Verdi/prestazioni.png" alt="">  
-                  </a>
-                </td>
-                <td class="col2">
-                  <a href="https://luigidannibale.altervista.org/Prestazioni/chirurgia.html">
-                    <img src="./img/Istituto Verdi/prestazione.png" alt="">  
-                  </a>
-                </td>
-              </tr>
-            </table>
-            
-            <hr class="separator wide-element">
-
-            <h3 class="proj-h3  wide-element"><a href="https://github.com/luigidannibale/WasaPhoto">WasaPhoto</a><img class="star2" src="./img/2 stars.png" alt=""></h3>
-            <span> Progetto per un esame universitario.</span>   
-            <table class="wide-element">                            
-              <tr>
-                <td class="col1">                  
-                    <img src="./img/WasaPhoto/1.png" alt="">              
-                </td>
-                <td class="col2">                  
-                    <img src="./img/WasaPhoto/2.png" alt="">                  
-                </td>
-              </tr>
-              <tr>                
-                <td class="col1">                  
-                    <img src="./img/WasaPhoto/3.png" alt="">              
-                </td>
-              </tr>
-            </table>
-
-          </section>
+  <main>
+    <section id="home">
+      <div class="det">
+        <div>
+          <h2 data-t="det"></h2>
+          <p><b data-t="nome"></b>: Luigi D'annibale<br><b data-t="eta"></b>: <span id="age"></span><br><b data-t="pos"></b>: Aprilia (LT), Italy</p>
         </div>
-        
-        <script src="./docs/scale.fix.js"></script>
-        <script src="./docs/scripts.js"></script>      
-        <script src="./docs/age.js"></script>  
-        <script src="./docs/pagechanger.js"></script>
-    </body>
+        <img class="foto" src="img/foto.jpg" alt="Luigi D'annibale" width="150" height="200">
+      </div>
+      <h2 class="mt" data-t="about"></h2>
+      <div id="aboutText"></div>
+    </section>
+
+    <section id="contatti">
+      <h2 data-t="n_ct"></h2>
+      <p class="quote" data-t="ctText"></p>
+      <p>
+        <span data-t="mailPers"></span>: <a href="mailto:luigi.dannibale02@gmail.com">luigi.dannibale02@gmail.com</a><br>
+        <span data-t="mailWork"></span>: <a href="mailto:l.dannibale@reply.it">l.dannibale@reply.it</a><br>
+        <span data-t="wa"></span>: <a href="https://wa.me/393317626937" target="_blank" rel="noopener">+39 331-7626937</a>
+      </p>
+    </section>
+
+    <section id="curriculum">
+      <h2 data-t="n_cv"></h2>
+      <a id="cvDl" class="btn" download data-t="cvDl" hidden></a>
+      <div id="cvBox"></div>
+    </section>
+
+    <section id="competenze">
+      <h2 data-t="n_sk"></h2>
+      <p class="quote" data-t="skQuote"></p>
+      <button id="skView" class="skv" type="button" aria-pressed="false" data-t="skPath"></button>
+      <p class="legend" id="skLegend"></p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div role="tabpanel" id="skPanel"><ul class="sk" id="skList"></ul></div>
+    </section>
+
+    <section id="istruzione">
+      <h2 data-t="n_ed"></h2>
+      <p class="quote" data-t="edQuote"></p>
+      <div id="school"></div>
+      <h3 class="s" data-t="studyProj"></h3>
+      <div id="study"></div>
+      <h3 class="s" data-t="styleEx"></h3>
+      <div id="style"></div>
+    </section>
+
+    <section id="percorso">
+      <h2 data-t="n_pe"></h2>
+      <p class="quote" data-t="peQuote"></p>
+      <ul class="tl" id="journey"></ul>
+    </section>
+  </main>
+</div>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
 </html>
